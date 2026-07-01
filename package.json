@@ -1,0 +1,6 @@
+{
+  "name": "clipscout",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Upload a video clip, get similar clip matches on YouTube plus quick-search links for TikTok and Instagram."
+}
